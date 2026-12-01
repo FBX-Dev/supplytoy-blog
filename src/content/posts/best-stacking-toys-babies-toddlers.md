@@ -135,3 +135,4 @@ Everything else in this category is a variation on those three ideas.
 - Stacking and nesting are the earliest form of the size and quantity work described in [blocks and early maths sense](/post/blocks-and-early-math-sense).
 - Two-year-olds get a completely different use out of the same cups, which is covered in [toys for 2-year-olds](/post/best-toys-for-2-year-olds).
 - If the baby is still under three months, [toys for 0 to 3 months](/post/toys-for-0-to-3-months) is the earlier band.
+- For the head-to-head question parents actually ask, [stacking rings or nesting cups](/post/stacking-rings-vs-nesting-cups) compares the two by the skill each one asks for.

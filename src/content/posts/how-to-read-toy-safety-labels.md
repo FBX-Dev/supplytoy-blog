@@ -106,3 +106,4 @@ Behind the label, what you actually want is traceability: a tracking label, a ce
 - And the magnet rules get their own piece in [magnet toy safety](/post/magnet-toy-safety-swallowing-risk).
 - The art-supply version of the same label reading is in [art and craft supplies for 4 and 5-year-olds](/post/art-and-craft-supplies-for-4-and-5-year-olds).
 - Why a piece of furniture carries no toy label at all is explained in [kids tables and chairs](/post/kids-tables-and-chairs).
+- Not every mark on the box is a certificate; [toy safety symbols and meanings](/post/toy-safety-symbols-and-meanings) sorts out who actually stands behind each one.

@@ -101,3 +101,4 @@ If your garden cannot give the set its use zone, the honest answer is a smaller 
 - Anything ridden or wheeled in the same garden belongs with [choosing a first bike and helmet](/post/choosing-a-first-bike-and-helmet).
 - And what climbing equipment is actually for is argued in [gross motor play and risky play](/post/gross-motor-play-and-risky-play).
 - The quiet ground-level installation that has to be kept out of the swing's arc is covered in [sandboxes and sand play](/post/sandboxes-and-sand-play).
+- If the terminology itself is the confusing part, [what is a playset](/post/what-is-a-playset) explains the home and public standards the labels refer to.

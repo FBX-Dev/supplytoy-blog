@@ -120,3 +120,4 @@ Skip the electronic learning products for the first three years, and spend the d
 - The link between sound and language is in [music toys and language development](/post/music-toys-and-language-development).
 - For the age band this leads into, see [toys for 1-year-olds](/post/best-toys-for-1-year-olds).
 - The months before the first board book are covered in [toys for 0 to 3 months](/post/toys-for-0-to-3-months).
+- When a new baby changes the reading routine, see [Big Brother or Sister: Helping Your Older Child Adjust to a New Baby](/post/new-baby-and-older-sibling-adjustment).

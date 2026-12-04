@@ -90,3 +90,4 @@ The maths here is invisible and slow: same and different, bigger and smaller, in
 - Puzzles follow the same logic of matching shape to space, per [the age-by-age puzzle guide](/post/puzzles-by-age-parents-guide).
 - Magnetic tiles are the next step in the same progression, covered in [what to look for in magnetic tiles](/post/magnetic-tiles-what-to-look-for).
 - The next stage up is [early maths toys for 4 and 5-year-olds](/post/early-maths-toys-for-4-and-5-year-olds).
+- For the wider case that blocks work best when a child sets the goal, see [Let Them Lead: Why Self-Directed Play Does the Heavy Lifting](/post/self-directed-play-why-kids-need-to-lead).

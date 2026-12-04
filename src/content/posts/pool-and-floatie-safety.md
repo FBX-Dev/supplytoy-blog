@@ -105,3 +105,4 @@ Three of the six toy-related deaths recorded for 2024 were flotation toy drownin
 - The wider outdoor-risk picture is in [playground and outdoor play safety](/post/playground-and-outdoor-play-safety).
 - A second-hand life jacket is only as good as its history, which is the habit in [how to check toy recalls](/post/how-to-check-toy-recalls).
 - Once the children are bigger and faster, [outdoor toys for kids 6 to 12](/post/outdoor-toys-for-kids-6-to-12) picks the thread back up.
+- For the everyday bathtub and water-table version of the same supervision rule, see [Water Play That's Worth It: The Free Sensory Toy and the One Rule That Comes First](/post/water-play-and-splash-pads).

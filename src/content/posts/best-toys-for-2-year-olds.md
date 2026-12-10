@@ -105,3 +105,4 @@ The trick at this age is not finding the right toy. It is buying few enough that
 - Puzzle difficulty jumps quickly, and [puzzles by age](/post/puzzles-by-age-parents-guide) maps the sequence.
 - If you are buying for someone else's two-year-old, [gifts for 2-year-olds](/post/gifts-for-2-year-olds) starts from the same question.
 - Push and ride-on toys are covered in [ride-on toys and push cars](/post/best-ride-on-toys-push-cars-toddlers).
+- If the budget only stretches to one toy this year, [If You Only Buy One Toy for a Toddler](/post/if-you-only-buy-one-toy-for-a-toddler) works through the choice.

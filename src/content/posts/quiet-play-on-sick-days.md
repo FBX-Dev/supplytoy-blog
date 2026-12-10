@@ -84,3 +84,4 @@ On sick days the target is small: let the child be comfortable, let them stop wh
 - Picking a puzzle that can be finished or abandoned easily is covered in [Puzzles by Age: A Parent's Guide to Choosing the Right One](/post/puzzles-by-age-parents-guide).
 - Putting a small, familiar set back before adding more comes from [Why Fewer Toys Lead to Better Play (and How to Rotate Them)](/post/fewer-toys-better-play-toy-rotation).
 - For a quiet building toy that wipes down easily, see [Magnetic Tiles for Toddlers: What to Check Before You Buy](/post/magnetic-tiles-what-to-look-for).
+- When a hands-on tray would pass an indoor afternoon, [Kinetic Sand and Indoor Sand Play](/post/kinetic-sand-and-indoor-sand-play-guide) covers what to buy and the cleanup.

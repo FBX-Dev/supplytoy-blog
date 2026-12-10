@@ -105,3 +105,4 @@ Three products in the same aisle are worth leaving there. Amber necklaces, becau
 - Comfort objects come into the picture at the same age, as covered in [how to choose a first stuffed animal or lovey](/post/how-to-choose-first-stuffed-animal-lovey).
 - The first books are the other thing that goes in the mouth, per [board books and first learning toys](/post/board-books-first-learning-toys-guide).
 - And the toys that take over once the mouthing stops are in [toys for 12 to 18 months](/post/toys-for-12-to-18-months).
+- Where the comfort object belongs at bedtime is the question in [Safe Sleep Space: What Belongs in the Crib](/post/safe-sleep-space-what-belongs-in-the-crib).

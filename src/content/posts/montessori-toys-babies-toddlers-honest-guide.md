@@ -130,3 +130,4 @@ Buy real, functional objects. Prefer self-correcting designs. Isolate one diffic
 - The underlying idea is covered separately in [what open-ended actually means](/post/open-ended-toys-what-it-means).
 - A comfort object is the one exception to the minimalist shelf, and [choosing a first stuffed animal](/post/how-to-choose-first-stuffed-animal-lovey) explains why.
 - The same developmental-not-chronological logic is what a child with a difference needs most, per [toys and play for children with special needs](/post/toys-and-play-for-children-with-special-needs).
+- That preference for plain, child-led toys over flashing ones is argued in [why simple toys beat gadget-heavy ones](/post/why-simple-toys-beat-gadget-heavy-ones).

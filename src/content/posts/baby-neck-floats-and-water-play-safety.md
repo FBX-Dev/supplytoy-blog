@@ -107,3 +107,4 @@ The United States published a mandatory standard for baby neck floats on 15 Dece
 - For the months before that, [toys for 0 to 3 months](/post/toys-for-0-to-3-months) is the earlier article.
 - Bath time overlaps with the mould problem in [bath toys that will not grow mould](/post/best-bath-toys-that-wont-grow-mold).
 - And the outdoor version of the same supervision question is in [playground and outdoor play safety](/post/playground-and-outdoor-play-safety).
+- Hot weather changes when and how long the water play lasts, which [summer heat and outdoor toy safety](/post/heat-and-outdoor-toy-safety-in-summer) covers.

@@ -100,3 +100,4 @@ If you are starting from scratch, [a balance bike for a toddler](https://www.ama
 - Scooter and ride-on choice is covered in [scooters and ride-on toys](/post/scooters-and-ride-on-toys-for-kids).
 - Helmets come off before playground equipment, which is covered in [playground and outdoor play safety](/post/playground-and-outdoor-play-safety).
 - For the age at which a first bike usually arrives, see [toys for 6-year-olds](/post/best-toys-for-6-year-olds).
+- For the scooter and balance-bike alternatives, including which helmet and where to ride, see [kid-powered vehicles](/post/kid-powered-vehicles-buying-guide).

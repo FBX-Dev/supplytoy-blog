@@ -97,3 +97,4 @@ Buy for what the child will do, not for what the toy will do. A gadget that ligh
 - Why the child has to be the one leading is the subject of [self-directed play](/post/self-directed-play-why-kids-need-to-lead).
 - For the other side of the argument, see [whether app-connected toys are worth it](/post/app-connected-toys-worth-it).
 - If your child loses interest quickly, [why kids abandon toys](/post/why-kids-abandon-toys) is worth a read.
+- For the first building set, where the same open-ended principle meets three very different materials, see [First Building Set: Wooden Blocks, Magnetic Tiles, or Plastic Bricks](/post/first-building-set-comparison-blocks-tiles-bricks).

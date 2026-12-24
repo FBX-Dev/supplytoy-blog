@@ -85,3 +85,4 @@ CE and UKCA are declarations written by the manufacturer. A CPC is a manufacture
 - For the small-parts and age-label side of the same question, see [Toy Safety Checklist: Choking Hazards, Age Labels, and Small Parts](/post/toy-safety-checklist-choking-hazards).
 - The art-materials paragraph has a practical companion in [Art and Craft Supplies for 4 and 5 Year Olds: Reading the Labels](/post/art-and-craft-supplies-for-4-and-5-year-olds).
 - When the hazard is something swallowed rather than a label, read [Magnet Toy Safety: Why Two Swallowed Magnets Are an Emergency](/post/magnet-toy-safety-swallowing-risk).
+- Moving those same questions into a classroom or childcare room takes a few extra steps, covered in [Childcare and Preschool Toy Safety: Four Questions Worth Asking](/post/childcare-and-preschool-toy-safety).

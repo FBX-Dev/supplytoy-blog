@@ -102,3 +102,4 @@ Keep corded toys for supervised floor play. Take everything with a cord, strap, 
 - Cot toys are where this risk concentrates, which is why it comes up in the [6 to 12 month guide](/post/best-toys-6-to-12-months).
 - Older and secondhand items are the usual source, per the [secondhand checklist](/post/secondhand-toys-safety-checklist).
 - The cord rule that governs everything else near a cot also governs [pacifiers and teethers](/post/pacifiers-teethers-and-teething-toys).
+- The same loose-tie check applies when children build their own hideouts, discussed in [Fort Building Kits and Play Tents: Buy the Rules, Not the Tent](/post/fort-building-kits-and-play-tents).

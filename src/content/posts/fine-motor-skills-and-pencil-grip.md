@@ -105,3 +105,4 @@ Let the child scribble for another year. When the hand is ready, the grip turns 
 - Puzzles train the same hand control for far less money, per [puzzles for 4 and 5-year-olds](/post/puzzles-for-4-and-5-year-olds).
 - The age guide is [toys for 4 and 5-year-olds](/post/best-toys-for-4-and-5-year-olds).
 - And the maths that runs alongside it is in [early maths toys for 4 and 5-year-olds](/post/early-maths-toys-for-4-and-5-year-olds).
+- Seated work also depends on the chair and table fitting the child, which [Kids' Desk and Chair Ergonomics: Fit, Clearance, and Room Setup](/post/kids-desk-and-chair-ergonomics-buying-guide) walks through.

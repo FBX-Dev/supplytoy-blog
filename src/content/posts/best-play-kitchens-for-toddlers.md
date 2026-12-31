@@ -126,3 +126,4 @@ Then put it in the busiest room in the house with room for two children, and add
 - As a gift it comes up in [gifts for 2-year-olds](/post/gifts-for-2-year-olds).
 - Something this large is a good argument for [toy rotation](/post/fewer-toys-better-play-toy-rotation).
 - The other large object a toddler climbs on is dealt with in [kids tables and chairs](/post/kids-tables-and-chairs).
+- Once the kitchen is in place, [Play Food and Kitchen Accessories for Pretend Cooking: Start With the Smallest Piece](/post/play-food-and-kitchen-accessories-for-pretend-cooking) explains how to screen the props that go with it.

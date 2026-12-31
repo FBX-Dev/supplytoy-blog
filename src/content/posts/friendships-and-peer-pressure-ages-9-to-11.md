@@ -103,3 +103,4 @@ You cannot pick your child's friends. You can pick what he plays, how it is play
 - For the games that survive a table of mixed ages and moods, see [family board games that get played](/post/family-board-games-that-get-played).
 - The outdoor side of playing in pairs is set out in [outdoor toys for kids 6 to 12](/post/outdoor-toys-for-kids-6-to-12).
 - And why the pile of abandoned toys is usually a design problem is in [why kids abandon toys](/post/why-kids-abandon-toys).
+- When visits move to a friend's house or an overnight, [Playdate and Sleepover Toy Safety: Align the Rules Before You Leave](/post/playdate-and-sleepover-toy-safety) covers the rules worth agreeing on first.

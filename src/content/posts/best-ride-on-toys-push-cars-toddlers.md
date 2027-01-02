@@ -122,3 +122,4 @@ Skip the pedal tricycle unless the child can already reach the pedals, and skip 
 - For the age band just above, see [toys for 2-year-olds](/post/best-toys-for-2-year-olds).
 - Helmets and axle checks fall under the [toy safety checklist](/post/toy-safety-checklist-choking-hazards).
 - The powered versions of these bring a different problem, covered in [lithium battery toys and charging safety](/post/lithium-battery-toys-and-charging-safety).
+- [Kid-Powered Vehicles: Scooters, Balance Bikes and Tricycles](/post/kid-powered-vehicles-buying-guide)

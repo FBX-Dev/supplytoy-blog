@@ -106,3 +106,6 @@ Buy fewer pieces, keep them reachable, rotate them, and then get out of the way.
 - And the clearest example of an open-ended toy is [a plain set of wooden blocks](/post/best-wooden-building-blocks-1-to-3).
 - An open-ended toy also has to be matched to what a child can actually do, which is the argument in [toys and play for children with special needs](/post/toys-and-play-for-children-with-special-needs).
 - The toys that outlast a trend are the ones that do more than one thing, which is what makes them the answer to [friendships and peer pressure at 9 to 11](/post/friendships-and-peer-pressure-ages-9-to-11).
+- [Fort Building Kits and Play Tents: Buy the Rules, Not the Tent](/post/fort-building-kits-and-play-tents)
+- [If You Only Buy One Toy for a Toddler: A Practical Way to Decide](/post/if-you-only-buy-one-toy-for-a-toddler)
+- [Why Simple Toys Beat Gadget-Heavy Ones](/post/why-simple-toys-beat-gadget-heavy-ones)

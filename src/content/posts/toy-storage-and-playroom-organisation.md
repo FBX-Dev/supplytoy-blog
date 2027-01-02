@@ -108,3 +108,4 @@ Open, shallow and lidless beats attractive every time, because it is the only ve
 - If the backlog is being cleared out rather than stored, [secondhand toy safety](/post/secondhand-toys-safety-checklist) is the checklist for what to pass on.
 - And what is living at the bottom of the box is answered by [how to clean and sanitise toys](/post/how-to-clean-and-sanitise-toys).
 - The smaller version of the same problem in someone else's house is covered in [the grandparent toy setup](/post/grandparents-house-toy-setup).
+- [Pack the Toys Last When You Move House With Kids](/post/moving-to-a-new-home-with-kids)

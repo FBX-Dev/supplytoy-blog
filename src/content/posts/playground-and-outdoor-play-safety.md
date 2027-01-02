@@ -105,3 +105,5 @@ Everything else is maintenance. Check what the equipment is standing on, tighten
 - And the baseline list is in [choking hazards and toy safety](/post/toy-safety-checklist-choking-hazards).
 - In, on and around water the failure mode is different, and it is covered in [pool and floatie safety](/post/pool-and-floatie-safety).
 - The one piece of outdoor equipment with no surfacing rule at all is covered in [sandboxes and sand play](/post/sandboxes-and-sand-play).
+- [Summer Heat and Outdoor Toy Safety: A Timing Problem, Not a Toy Problem](/post/heat-and-outdoor-toy-safety-in-summer)
+- [Playsets, Defined: Home Playground Equipment, Standards, and Terms](/post/what-is-a-playset)

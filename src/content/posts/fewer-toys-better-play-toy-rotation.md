@@ -131,3 +131,4 @@ Then spend nothing, and watch what happens to how long your child plays.
 - Hand-me-downs are the same problem in a different form, covered in [gifts for a second child](/post/gifts-for-a-second-child).
 - Two children change the arithmetic, and that is covered in [play for siblings and mixed ages](/post/sibling-play-and-shared-toys).
 - The practical version of clearing the shelf is [selling and donating second-hand toys](/post/secondhand-toys-selling-and-donating).
+- [Toy Libraries and Toy Rental Services: Borrowing Play Instead of Buying It](/post/toy-libraries-and-toy-rental-services)

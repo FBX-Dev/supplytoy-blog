@@ -93,3 +93,4 @@ Injuries in this age group are usually about the environment, not the child's ju
 - The helmet and axle rules are in the [toy safety checklist](/post/toy-safety-checklist-choking-hazards).
 - The one piece of outdoor equipment to keep off the list at this age is covered in [trampolines and bounce safety](/post/trampolines-and-bounce-safety-for-preschoolers).
 - The device that is sold to help with this, and does not, is covered in [baby walkers, jumpers and activity centres](/post/baby-walkers-jumpers-and-activity-centres-safety).
+- [Gardening With Kids: What They Really Learn](/post/gardening-with-kids-what-they-really-learn)

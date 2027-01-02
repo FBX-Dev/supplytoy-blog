@@ -131,3 +131,6 @@ Separate older and younger children's toys physically. And treat button batterie
 - Cords, ribbons and strings are handled in [strangulation hazards](/post/toy-cord-and-string-strangulation-hazards).
 - Recalls, and how to check whether something you already own is affected, are covered in [how to check toy recalls](/post/how-to-check-toy-recalls).
 - The newest mandatory standard in this area is the one for [water beads](/post/water-beads-and-sensory-play-safety).
+- [Playdate and Sleepover Toy Safety: Align the Rules Before You Leave](/post/playdate-and-sleepover-toy-safety)
+- [Safe Sleep Space: What Belongs in the Crib](/post/safe-sleep-space-what-belongs-in-the-crib)
+- [Toy Safety Symbols and What They Actually Mean](/post/toy-safety-symbols-and-meanings)

@@ -22,6 +22,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        # 🔴 sitemap 的 lastmod 取每篇 md 最近一次 git 提交时间，需要完整历史；
+        # 默认 fetch-depth=1 会让 CI 退回到 published 日期，与本地构建不一致。
+        with:
+          fetch-depth: 0
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4

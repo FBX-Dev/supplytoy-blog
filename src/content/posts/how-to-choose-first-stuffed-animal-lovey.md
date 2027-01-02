@@ -101,3 +101,4 @@ Everything else about a first comfort object is decoration.
 - Soft toys are the most commonly handed-down toy, so the [secondhand toy checklist](/post/secondhand-toys-safety-checklist) is worth a look first.
 - The larger version of the same decision is [dolls and dollhouses](/post/dolls-and-dollhouses).
 - The other object that goes in the mouth at the same age is covered in [pacifiers, teethers and teething toys](/post/pacifiers-teethers-and-teething-toys).
+- [Quiet Play on Sick Days: What to Reach For When a Child Is Unwell](/post/quiet-play-on-sick-days)

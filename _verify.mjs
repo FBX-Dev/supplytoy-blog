@@ -251,44 +251,34 @@ console.log("\n【6】标签页 noindex 与 sitemap 收录");
 	);
 	ok("标签统计", `${counts.size} 个不同标签，${indexable.size} 个 ≥2 篇`);
 
-	let multiOk = 0;
-	let singleOk = 0;
-	let multiBad = 0;
-	let singleBad = 0;
+	// 🔴 2027-01-02 SEO/GEO 收敛：**所有** tag 页一律 noindex, follow
+	let tagOk = 0;
+	let tagBad = 0;
 	for (const f of html) {
 		const r = rel(f);
 		if (!r.startsWith("/tag/")) continue;
-		const slug = r.slice(5).replace(/\.html$/, "");
 		const s = read(f);
-		const hasNoindex = /<meta name="robots" content="noindex, follow"/.test(s);
-		if (indexable.has(slug)) {
-			if (hasNoindex) multiBad++;
-			else multiOk++;
-		} else {
-			if (hasNoindex) singleOk++;
-			else singleBad++;
-		}
+		if (/<meta name="robots" content="noindex, follow"/.test(s)) tagOk++;
+		else tagBad++;
 	}
-	multiBad === 0
-		? ok("多篇标签页均未 noindex", `${multiOk} 个`)
-		: bad("多篇标签页被误加 noindex", `${multiBad} 个`);
-	singleBad === 0
-		? ok("单篇标签页均 noindex", `${singleOk} 个`)
-		: bad("单篇标签页漏加 noindex", `${singleBad} 个`);
+	tagBad === 0
+		? ok("全部标签页均 noindex, follow", `${tagOk} 个`)
+		: bad("标签页漏加 noindex", `${tagBad} 个`);
 
 	// sitemap 组成
 	const sm = read(path.join(DIST, "sitemap-0.xml"));
 	const urls = [...sm.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1]);
+	const mods = [...sm.matchAll(/<lastmod>([^<]*)<\/lastmod>/g)].map(
+		(m) => m[1],
+	);
 	ok("sitemap 条数", `${urls.length} 条`);
 
-	// 🔴 sitemap 条数必须自洽（不写死总数）。
-	// 组成：1 首页 + N 文章 + 6 分类 + K 标签(≥2 篇) + 4 个枢纽页(/posts /categories /tags /friend-links)。
-	// K 由内容派生（见上 indexable），N 来自源 md 数 —— 两边都对上才算通过。
-	// 迁移时线上是 95 篇 / 152 条；每批新增 3 篇会自然涨到 155、158…
-	const EXPECT_SITEMAP = 1 + EXPECT_POSTS + EXPECT_CATS + indexable.size + 4;
+	// 组成：1 首页 + N 文章 + 6 分类 + 4 个枢纽页(/posts /categories /tags /friend-links)。
+	// tag 页 / 分页 / 搜索 / 后台全部不进 sitemap。
+	const EXPECT_SITEMAP = 1 + EXPECT_POSTS + EXPECT_CATS + 4;
 	urls.length === EXPECT_SITEMAP
 		? ok(
-				`sitemap = ${EXPECT_SITEMAP} 条（1 首页 + ${EXPECT_POSTS} 文章 + ${EXPECT_CATS} 分类 + ${indexable.size} 标签 + 4 枢纽）`,
+				`sitemap = ${EXPECT_SITEMAP} 条（1 首页 + ${EXPECT_POSTS} 文章 + ${EXPECT_CATS} 分类 + 4 枢纽，0 标签）`,
 			)
 		: bad(
 				"sitemap 条数与组成不符",
@@ -296,12 +286,16 @@ console.log("\n【6】标签页 noindex 与 sitemap 收录");
 			);
 
 	const sitemapTags = urls.filter((u) => u.includes("/tag/"));
-	sitemapTags.length === indexable.size
-		? ok("sitemap 标签数与可索引标签数一致", `${sitemapTags.length}`)
-		: bad(
-				"sitemap 标签数不符",
-				`sitemap ${sitemapTags.length} vs 可索引 ${indexable.size}`,
-			);
+	sitemapTags.length === 0
+		? ok("sitemap 不含任何 tag 页", "0")
+		: bad("sitemap 混入 tag 页", `${sitemapTags.length} 个`);
+
+	mods.length === urls.length
+		? ok("sitemap 每页均有真实 lastmod", `${mods.length} 条`)
+		: bad("sitemap 缺 lastmod", `${mods.length}/${urls.length}`);
+
+	const hasWww = urls.some((u) => u.startsWith("https://www."));
+	!hasWww ? ok("sitemap 主机名统一裸域") : bad("sitemap 混入 www 主机名");
 
 	const hasPagination = urls.some((u) => /\/posts\/\d+/.test(u));
 	!hasPagination ? ok("sitemap 不含分页") : bad("sitemap 混入分页 URL");
@@ -310,6 +304,44 @@ console.log("\n【6】标签页 noindex 与 sitemap 收录");
 	!hasAbout
 		? ok("sitemap 不含 /about /archive /friends")
 		: bad("sitemap 混入禁用页");
+
+	// llms.txt 与 robots.txt 的 SEO/GEO 硬断言
+	const llms = read(path.join(DIST, "llms.txt"));
+	const llmsIndex = llms.split("## Full article index")[1] ?? "";
+	const llmsPostLinks = [
+		...llmsIndex.matchAll(/https:\/\/supplytoy\.com\/post\/[a-z0-9-]+/g),
+	].map((m) => m[0]);
+	llmsPostLinks.length === EXPECT_POSTS &&
+	new Set(llmsPostLinks).size === EXPECT_POSTS
+		? ok("llms.txt 完整索引全部文章", `${llmsPostLinks.length} 篇`)
+		: bad(
+				"llms.txt 文章索引数不符",
+				`${llmsPostLinks.length} vs ${EXPECT_POSTS}`,
+			);
+	/Citation guidance/.test(llms) && /Site positioning/.test(llms)
+		? ok("llms.txt 含站点定位与引用规范")
+		: bad("llms.txt 缺站点定位或引用规范");
+
+	const robots = read(path.join(DIST, "robots.txt"));
+	const requiredBots = [
+		"Googlebot",
+		"Bingbot",
+		"OAI-SearchBot",
+		"ChatGPT-User",
+		"PerplexityBot",
+		"Claude-SearchBot",
+	];
+	const missingBots = requiredBots.filter(
+		(b) => !new RegExp(`User-agent: ${b}\\nAllow: /`).test(robots),
+	);
+	missingBots.length === 0
+		? ok("robots.txt 显式放行搜索与 AI 引用爬虫", `${requiredBots.length} 组`)
+		: bad("robots.txt 缺显式 Allow 组", missingBots.join(", "));
+	const robotsHasTraining =
+		/User-agent: (GPTBot|ClaudeBot|CCBot|Google-Extended)/.test(robots);
+	!robotsHasTraining
+		? ok("robots.txt 未改动训练爬虫策略")
+		: bad("robots.txt 混入训练爬虫规则");
 }
 
 // ── 7. 内链完整性 ──────────────────────────────────────

@@ -129,14 +129,14 @@ const pchecks = [
 ];
 for (const [n, v] of pchecks) console.log(`  ${v ? "PASS" : "FAIL"}  ${n}`);
 
-// 5. 单篇标签页 noindex
+// 5. 🔴 2027-01-02 SEO/GEO 收敛：全部标签页（含多篇）一律 noindex, follow
 const single = await body("/tag/16-cfr-12505");
 console.log(
 	`  ${/noindex, follow/.test(single) ? "PASS" : "FAIL"}  单篇标签页 noindex`,
 );
 const multi = await body("/tag/toy-safety");
 console.log(
-	`  ${!/noindex/.test(multi) ? "PASS" : "FAIL"}  多篇标签页无 noindex`,
+	`  ${/noindex, follow/.test(multi) ? "PASS" : "FAIL"}  多篇标签页 noindex（新策略）`,
 );
 
 // 6. 基础设施（并发）

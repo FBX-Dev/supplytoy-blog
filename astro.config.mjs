@@ -1,5 +1,3 @@
-import fs from "node:fs";
-import path from "node:path";
 import { unified } from "@astrojs/markdown-remark";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
@@ -22,6 +20,7 @@ import rehypeSlug from "rehype-slug";
 import remarkDirective from "remark-directive";
 import remarkMath from "remark-math";
 import remarkSectionize from "remark-sectionize";
+import { getSitemapLastMods } from "./scripts/sitemap-lastmod.mjs";
 
 import {
 	expressiveCodeConfig,
@@ -55,53 +54,10 @@ import { resolveFontMode } from "./src/utils/fontMode.ts";
 const customFontsEnabled = resolveFontMode(siteConfig) === "custom";
 
 /**
- * 构建期算出「该进 sitemap 的标签 slug」集合（= 文章数 ≥2 的标签）。
- *
- * 为什么要在配置里手算一遍，而不是引用 `src/utils/taxonomy-utils.ts` 里的函数：
- * sitemap 的 `filter` 是**同步**的（`filter?(page: string): boolean`），
- * 而读取 content collection 是异步的；配置模块顶层直接扫 md 文件反而更简单可靠。
- * 判据必须与 `src/pages/tag/[tag].astro` 的 noindex 判据一致（同为「≥2 篇」），
- * 否则会出现「页面 noindex 却进了 sitemap」这种自相矛盾的状态。
+ * 构建期算出的每个规范页真实更新时间（来自 git 提交时间 / front-matter published）。
+ * 文章更新后重新 build 即自动刷新，不用手工维护。
  */
-const SITEMAP_INDEXABLE_TAGS = (() => {
-	const dir = path.join(import.meta.dirname, "src/content/posts");
-	const counts = new Map();
-	let files = [];
-	try {
-		files = fs.readdirSync(dir).filter((f) => f.endsWith(".md"));
-	} catch {
-		return new Set();
-	}
-	for (const f of files) {
-		let txt = "";
-		try {
-			txt = fs.readFileSync(path.join(dir, f), "utf8");
-		} catch {
-			continue;
-		}
-		const fm = txt.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-		if (!fm) continue;
-		const tm = fm[1].match(/^tags:\r?\n((?: {2}- .*\r?\n?)*)/m);
-		if (!tm) continue;
-		for (const line of tm[1].split(/\r?\n/)) {
-			const mm = line.match(/^ {2}- (.*)$/);
-			if (!mm) continue;
-			const name = mm[1].trim().replace(/^["']|["']$/g, "");
-			if (!name) continue;
-			counts.set(name, (counts.get(name) || 0) + 1);
-		}
-	}
-	const slugify = (n) =>
-		n
-			.trim()
-			.toLowerCase()
-			.replace(/\./g, "")
-			.replace(/[^a-z0-9]+/g, "-")
-			.replace(/^-+|-+$/g, "");
-	return new Set(
-		[...counts.entries()].filter(([, c]) => c >= 2).map(([n]) => slugify(n)),
-	);
-})();
+const SITEMAP_LASTMOD = getSitemapLastMods();
 
 // https://astro.build/config
 export default defineConfig({
@@ -267,8 +223,9 @@ export default defineConfig({
 			preprocess: vitePreprocess(),
 		}),
 		sitemap({
-			// 目标：与老站 sitemap 对齐（152 条 = 1 首页 + 95 文章 + 6 分类页
-			// + 46 标签页(≥2 篇) + /posts + /categories + /tags + /friend-links）。
+			// 目标（2027-01-02 SEO/GEO 收敛）：只放可索引的规范页
+			// = 1 首页 + 128 文章 + 6 分类页 + /posts + /categories + /tags + /friend-links。
+			// tag 页、分页、搜索、后台一律不进；每页 lastmod 由 SITEMAP_LASTMOD 提供真实更新时间。
 			//
 			// ⚠️ 这里是**白名单式**判断，不是"排除几个"：Mizuki 原版会产出一堆
 			// 本站用不到的东西（/about、/archive、/friends、/atom、/rss、分页），
@@ -278,7 +235,7 @@ export default defineConfig({
 
 				// 1) 首页
 				if (pathname === "/") return true;
-				// 2) 95 篇文章
+				// 2) 全部文章正文
 				if (pathname.startsWith("/post/")) return true;
 				// 3) 6 个分类页
 				if (pathname.startsWith("/category/")) return true;
@@ -291,26 +248,24 @@ export default defineConfig({
 				) {
 					return true;
 				}
-				// 5) 标签页：只有 ≥2 篇文章的才收录（46 个）。
-				//    判据来自 SITEMAP_INDEXABLE_TAGS —— 由构建期扫描内容生成，
-				//    与 tag/[tag].astro 里的 noindex 判据同源，避免两边打架。
-				if (pathname.startsWith("/tag/")) {
-					const slug = pathname.slice("/tag/".length).replace(/\/$/, "");
-					return SITEMAP_INDEXABLE_TAGS.has(slug);
-				}
+				// 5) 标签页全部 noindex, follow（2027-01-02 用户决定收敛索引面），
+				//    因此一律不进 sitemap；分页/搜索/后台同样不进。
+				if (pathname.startsWith("/tag/")) return false;
 				// 其余（/about、/archive、/friends、/atom、/rss、/posts/N 分页…）一律不收录
 				return false;
 			},
 			serialize: (item) => {
 				// 文章页 priority 高，枢纽页次之 —— 与老站结构对齐
 				const pathname = new URL(item.url).pathname;
+				const lastmod = SITEMAP_LASTMOD.forPath(pathname);
+				const base = lastmod ? { ...item, lastmod } : { ...item };
 				if (pathname === "/") {
-					return { ...item, changefreq: "daily", priority: 1.0 };
+					return { ...base, changefreq: "daily", priority: 1.0 };
 				}
 				if (pathname.startsWith("/post/")) {
-					return { ...item, changefreq: "weekly", priority: 0.8 };
+					return { ...base, changefreq: "weekly", priority: 0.8 };
 				}
-				return { ...item, changefreq: "weekly", priority: 0.6 };
+				return { ...base, changefreq: "weekly", priority: 0.6 };
 			},
 		}),
 		mdx(),

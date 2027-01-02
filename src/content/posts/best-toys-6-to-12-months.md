@@ -106,3 +106,4 @@ That list costs less than a single battery-powered activity centre, and it will 
 - Book choice matters more than it looks, and [board books as first learning toys](/post/board-books-first-learning-toys-guide) explains why.
 - The cot toy cord problem is covered properly in [cord and string strangulation hazards](/post/toy-cord-and-string-strangulation-hazards).
 - Water play at this age follows its own rules; [baby neck floats and water play safety](/post/baby-neck-floats-and-water-play-safety) is worth reading before the first paddling pool.
+- [Stacking Rings or Nesting Cups: Choose by What Your Child Can Do Now](/post/stacking-rings-vs-nesting-cups)

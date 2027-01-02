@@ -17,11 +17,9 @@ export function slugifyTaxonomy(name: string): string {
 }
 
 /**
- * 只有 1 篇文章的标签页**不进 sitemap 且 noindex, follow**。
- *
- * 原因：302 个标签里绝大多数只对应 1 篇，若全部收录会产出大量近乎空白的页面，
- * 稀释整站质量（老站就是这么做的：46 个 ≥2 篇的进 sitemap，其余不进）。
- * 页面本身仍然生成并可访问 —— 只是不请搜索引擎收录。
+ * 历史阈值（2027-01-02 起已停用）：此前仅 ≥2 篇的标签页进 sitemap。
+ * 现按用户 SEO/GEO 要求，**所有**标签页统一 `noindex, follow` 且不进 sitemap，
+ * 此常量仅留作历史记录，不再参与任何判断。
  */
 export const MIN_TAG_POSTS_FOR_INDEX = 2;
 

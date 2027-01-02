@@ -128,3 +128,4 @@ Then avoid anything that talks. The point of pretend play is that the child supp
 - Real household objects beat plastic props, which is also the argument in [open-ended toys](/post/open-ended-toys-what-it-means).
 - The structured version of turn-taking is in [first board games for 4 and 5-year-olds](/post/first-board-games-for-4-and-5-year-olds).
 - The scaled-up version of the same play is [dolls and dollhouses](/post/dolls-and-dollhouses).
+- [Play Food and Kitchen Accessories for Pretend Cooking: Start With the Smallest Piece](/post/play-food-and-kitchen-accessories-for-pretend-cooking)
